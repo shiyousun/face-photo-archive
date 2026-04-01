@@ -1,0 +1,18 @@
+{
+  "name": "face-archive",
+  "version": "1.0.0",
+  "displayName": "人像归档",
+  "description": "AI人脸识别批量照片归档 —— 提供参考人脸，全盘扫描匹配并归档",
+  "description_zh": "AI人脸识别批量照片归档 —— 提供参考人脸，全盘扫描匹配并归档",
+  "description_en": "AI face recognition batch photo archiving",
+  "author": "友哥",
+  "tags": ["face-recognition", "photo", "archive", "AI", "人脸识别", "照片归档"],
+  "category": "tools",
+  "dependencies": {
+    "python": ["facenet-pytorch", "Pillow", "torch"]
+  },
+  "scripts": {
+    "install-check": "scripts/install-check.sh",
+    "face-archive": "scripts/face_archive.py"
+  }
+}
