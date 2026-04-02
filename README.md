@@ -1,4 +1,5 @@
 # 🧠 Face Archive — AI 人脸识别照片归档工具
+> 详细使用说明及使用案例：https://mp.weixin.qq.com/s/CRDH92ZZeylJDTqIeViGmQ
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.8+-blue.svg" alt="Python">
@@ -8,6 +9,7 @@
 </p>
 
 > **给一张脸，找遍全盘。** 基于 facenet-pytorch 的本地 AI 人脸识别归档工具，从海量照片中精准找出特定人物的所有照片，统一归档。
+
 
 ## ✨ 这是什么？
 
